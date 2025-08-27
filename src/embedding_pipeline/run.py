@@ -1,5 +1,5 @@
 import click
-from pipeline import embedding_pipeline  # type: ignore
+from .pipeline import embedding_pipeline  # type: ignore
 
 
 @click.command(

@@ -17,4 +17,4 @@ services:
     depends_on:
       - qdrant
 volumes:
-  qdrant_data:    
+  qdrant_data:

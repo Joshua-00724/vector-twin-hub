@@ -4,7 +4,7 @@ from datasets import (Dataset, load_dataset,  # type: ignore
 from zenml import step
 from zenml.logger import get_logger
 
-from settings import settings
+from ..settings import settings
 
 logger = get_logger(__name__)
 

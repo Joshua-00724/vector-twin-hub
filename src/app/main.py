@@ -3,8 +3,8 @@ import sys
 import streamlit as st
 from PIL import Image  # type: ignore
 
-from ..vector_twin.qdrant import get_qdrant_client, get_top_k_similar_images
-from ..vector_twin.models import initialize_models, process_single_image
+from vector_twin.qdrant import get_qdrant_client, get_top_k_similar_images
+from vector_twin.models import initialize_models, process_single_image
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../")))
 
 LOGO = Image.open("assets/logo.png")

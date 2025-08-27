@@ -5,6 +5,10 @@ description = "Find your Twin Celebrity in Vector Space"
 authors = ["MichaelisTrofficus <miguel.otero.pedrido.1993@gmail.com>"]
 license = "MIT"
 readme = "README.md"
+packages = [
+    { include = "vector_twin", from = "src" },
+    { include = "embedding_pipeline", from = "src" }
+]
 
 [tool.poetry.dependencies]
 python = ">=3.11,<3.13"

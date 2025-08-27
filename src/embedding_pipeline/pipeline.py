@@ -1,9 +1,11 @@
-from settings import settings  # type: ignore
-from steps import (generate_embeddings, load_hf_dataset,  # type: ignore
-                   sample_dataset)
-from zenml import pipeline
-from zenml.config import DockerSettings
-from zenml.config.docker_settings import DockerBuildConfig
+from .settings import settings  # type: ignore
+from embedding_pipeline.steps import (generate_embeddings, 
+                   load_hf_dataset,  
+                   sample_dataset
+                   )# type: ignore
+from zenml import pipeline  # type: ignore
+from zenml.config import DockerSettings # type: ignore
+from zenml.config.docker_settings import DockerBuildConfig # type: ignore
 
 
 docker_settings = DockerSettings(build_config=DockerBuildConfig(dockerignore=".dockerignore"))
